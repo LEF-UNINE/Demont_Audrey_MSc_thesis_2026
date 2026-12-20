@@ -134,5 +134,5 @@ Sheet “Larve” (one row per plant and weighing date):
 2. plante: plant ID
 3. treatment: treatment (levels: OSR, FB, Ex)
 4. date: weighing date
-5. 5, 7, 9: Mass_L1, Mass_L2, Mass_L3: mass of larvae 1-3 on the plant (mg)
-6. 6, 8, 10: Stade_L1, Stade_L2, Stade_L3: larval status (levels: pesee= weighed, disparue= missing, immobile= immobile, nymphosee= pupated)
+5. 7, 9: Mass_L1, Mass_L2, Mass_L3: mass of larvae 1-3 on the plant (mg)
+6.  8, 10: Stade_L1, Stade_L2, Stade_L3: larval status (levels: pesee= weighed, disparue= missing, immobile= immobile, nymphosee= pupated)
