@@ -5,7 +5,7 @@ Audrey Demont, supervised by Sergio Rasmann and Ivan Hiltpold (2025-2026, Agrosc
 
 #### Role of faba bean root-derived compounds in the modulation of winter oilseed rape defenses and their effects on specialist herbivores
 
-This Master’s thesis investigated whether belowground compounds of faba bean modulate the defenses of winter oilseed rape (WOR, *Brassica napus*), and whether this affects a specialist herbivore. In greenhouse experiment, WOR was grown alone, intercropped with faba bean (FB, *Vicia faba*) or treated with FB root macerates (applied once (Mx1), twice (Mx2), or four times (Mx4)) or root exudates (Ex). Soil microbial functional activity (Biolog EcoPlate™), soil properties (pH, organic C, total N), plant volatile organic compounds (VOCs), leaf glucosinolates (GLS) and plant physiological traits were measured. Effect on the herbivore were tested through an oviposition choice test and a larval growth assay with Pieris brassicae. 
+This Master’s thesis investigated whether belowground compounds of faba bean modulate the defenses of winter oilseed rape (WOR, *Brassica napus*), and whether this affects a specialist herbivore. In greenhouse experiment, WOR was grown alone, intercropped with faba bean (FB, *Vicia faba*) or treated with FB root macerates (applied once, twice, or four times) or root exudates (Ex). Soil microbial functional activity (Biolog EcoPlate™), soil properties (pH, organic C, total N), plant volatile organic compounds (VOCs), leaf glucosinolates (GLS) and leaf optical indices and plant growth. Effect on the herbivore were tested through an oviposition choice test and a larval growth assay with Pieris brassicae. 
 
 study organisms
 - Winter oilseed rape (WOR, *Brassica napus* L.)
